@@ -1,0 +1,3176 @@
+# Vein - Detailed Product Requirements Document (PRD)
+
+Version: 1.0
+Status: Draft
+Project Type: AI Browser Extension
+Platform: Chrome (Manifest V3)
+Target Users: Heavy YouTube learners, students, researchers, developers, entrepreneurs, creators
+
+---
+
+# Table of Contents
+
+1. Executive Summary
+2. Problem Statement
+3. Why Existing Recommendation Systems Fail
+4. Product Vision
+5. Product Principles
+6. User Personas
+7. User Journey
+8. System Overview
+9. Core Innovation
+10. AI Architecture
+11. Recommendation Engine
+12. Data Flow
+13. Browser Extension Architecture
+14. Backend Architecture
+15. Database Design
+16. Knowledge Graph
+17. Vector Search
+18. Interest Evolution
+19. Discovery Engine
+20. Ranking Algorithm
+21. Explainability
+22. Dashboard
+23. Privacy
+24. Future Roadmap
+
+---
+
+# Executive Summary
+
+Vein is an AI-powered recommendation engine that transforms YouTube from a passive entertainment platform into an active knowledge discovery platform.
+
+Instead of asking
+
+"What is similar?"
+
+Vein asks
+
+"What would this person genuinely enjoy discovering next?"
+
+The extension continuously learns from viewing history and constructs a semantic representation of curiosity.
+
+Instead of recommending
+
+Python Tutorial Part 48
+
+it may recommend
+
+How NASA Uses Python for Mars Missions
+
+because the user also watches
+
+• Space
+• Programming
+• Engineering
+
+This is the fundamental innovation.
+
+---
+
+# Problem Statement
+
+Current recommendation systems optimize
+
+Watch Time
+
+instead of
+
+Knowledge Discovery.
+
+As a consequence
+
+Users become trapped inside
+
+• one creator
+
+• one niche
+
+• one ideology
+
+• one topic
+
+• one algorithmic loop
+
+Example
+
+User watches
+
+20 AI videos
+
+↓
+
+Homepage
+
+50 AI videos
+
+↓
+
+Subscriptions
+
+More AI
+
+↓
+
+Shorts
+
+Even more AI
+
+The user never discovers
+
+• AI + Biology
+
+• AI + Economics
+
+• AI + Neuroscience
+
+• AI + Archaeology
+
+Knowledge growth becomes extremely narrow.
+
+---
+
+# Product Principles
+
+Every recommendation should satisfy five principles.
+
+1.
+
+Relevant
+
+Matches user's interests.
+
+2.
+
+Novel
+
+Contains something new.
+
+3.
+
+Interdisciplinary
+
+Connects multiple domains.
+
+4.
+
+High Quality
+
+Educationally valuable.
+
+5.
+
+Explainable
+
+User understands why it appeared.
+
+---
+
+# User Personas
+
+## Student
+
+Goal
+
+Learn multiple subjects efficiently.
+
+Problems
+
+Cannot discover interdisciplinary educational videos.
+
+---
+
+## Software Engineer
+
+Goal
+
+Learn technologies.
+
+Problems
+
+Receives repetitive programming videos.
+
+Misses
+
+System Design
+
+Product
+
+Business
+
+Leadership
+
+Communication
+
+---
+
+## Researcher
+
+Goal
+
+Explore ideas.
+
+Problems
+
+Recommendations lack novelty.
+
+---
+
+## Entrepreneur
+
+Goal
+
+Learn
+
+Technology
+
+Marketing
+
+Finance
+
+Psychology
+
+Leadership
+
+Current YouTube treats every category separately.
+
+Vein combines them.
+
+---
+
+# User Journey
+
+Open YouTube
+
+↓
+
+Vein loads
+
+↓
+
+History synchronized
+
+↓
+
+Interest Graph updated
+
+↓
+
+New videos discovered
+
+↓
+
+Recommendations generated
+
+↓
+
+Explanation generated
+
+↓
+
+User clicks
+
+↓
+
+Feedback stored
+
+↓
+
+Graph updated
+
+---
+
+# Success Metrics
+
+Increase
+
+Discovery Rate
+
+Hidden Gem Rate
+
+Channel Diversity
+
+Topic Diversity
+
+Learning Retention
+
+Session Satisfaction
+
+Decrease
+
+Recommendation Repetition
+
+Creator Lock-in
+
+Echo Chamber Score
+
+```
+
+---
+
+# Core Innovation
+
+````md
+Traditional Recommendation
+
+User
+
+↓
+
+Nearest Neighbor Search
+
+↓
+
+Similar Video
+
+↓
+
+Same Topic
+
+↓
+
+Same Channel
+
+↓
+
+Homepage
+
+Vein
+
+User
+
+↓
+
+History Analysis
+
+↓
+
+Embedding Engine
+
+↓
+
+Knowledge Graph
+
+↓
+
+Intersection Engine
+
+↓
+
+Novel Discovery
+
+↓
+
+Homepage
+
+
+# Multi-Dimensional Interest Model
+
+Every user has
+
+Knowledge
+
+Entertainment
+
+Career
+
+Hobbies
+
+Skills
+
+Research
+
+News
+
+Personal Growth
+
+Each dimension becomes its own graph.
+
+Example
+
+Programming
+
+↓
+
+Python
+
+↓
+
+Machine Learning
+
+↓
+
+LLMs
+
+↓
+
+Agents
+
+↓
+
+MCP
+
+↓
+
+Distributed Systems
+
+Meanwhile
+
+Business
+
+↓
+
+Startup
+
+↓
+
+Sales
+
+↓
+
+Marketing
+
+↓
+
+Growth
+
+↓
+
+Finance
+
+The recommendation engine discovers where these graphs intersect.
+
+Programming
+
++
+
+Business
+
+↓
+
+AI Startup
+
+Programming
+
++
+
+Psychology
+
+↓
+
+Human Computer Interaction
+
+Programming
+
++
+
+Finance
+
+↓
+
+Quantitative Trading
+
+Programming
+
++
+
+Law
+
+↓
+
+AI Regulation
+
+This becomes the discovery engine.
+
+
+# Interest Graph
+
+Every node represents
+
+Topic
+
+Technology
+
+Creator
+
+Skill
+
+Concept
+
+Book
+
+Research Area
+
+Career
+
+Example
+
+Node
+
+Artificial Intelligence
+
+Edges
+
+Machine Learning
+
+LLMs
+
+Neural Networks
+
+Robotics
+
+Economics
+
+Education
+
+Future of Work
+
+Weights
+
+Every edge has
+
+confidence
+
+frequency
+
+importance
+
+recency
+
+novelty
+
+These weights continuously evolve.
+
+
+# User Memory Model
+
+Every watched video contributes
+
+Topic Score
+
+Creator Score
+
+Semantic Score
+
+Completion Score
+
+Time Score
+
+Retention Score
+
+Example
+
+Watched 95%
+
+↓
+
+High Confidence
+
+Watched 12%
+
+↓
+
+Low Confidence
+
+Rewatched five times
+
+↓
+
+Very High Importance
+
+
+# Curiosity Score
+
+Every interest receives
+
+InterestScore
+
+=
+
+Frequency
+
+×
+
+Completion
+
+×
+
+Rewatch
+
+×
+
+Recency
+
+×
+
+Semantic Confidence
+
+This prevents
+
+One accidental click
+
+from changing recommendations.
+
+
+# Knowledge Graph Example
+
+Programming
+
+│
+
+├── Python
+
+│ ├── FastAPI
+
+│ ├── Django
+
+│ ├── AI
+
+│ └── Data Science
+
+│
+
+Business
+
+│
+
+├── Marketing
+
+├── Sales
+
+├── Finance
+
+└── Operations
+
+Intersection
+
+Python
+
++
+
+Finance
+
+↓
+
+Algorithmic Trading
+
+Python
+
++
+
+Marketing
+
+↓
+
+Marketing Automation
+
+Python
+
++
+
+Operations
+
+↓
+
+Supply Chain Optimization
+
+
+# Recommendation Categories
+
+Daily Discoveries
+
+Based on strongest intersections.
+
+Hidden Gems
+
+Small creators with exceptional content.
+
+Expand Your Horizon
+
+Topics adjacent to current interests.
+
+Unexpected Connections
+
+Videos combining unrelated domains.
+
+Research Mode
+
+Academic papers
+
+conference talks
+
+lectures
+
+Deep Dive
+
+Multi-hour playlists.
+
+Quick Learn
+
+Videos under ten minutes.
+
+Challenge Me
+
+Videos outside comfort zone.
+
+
+# Explainability Engine
+
+Every recommendation contains
+
+Recommended because
+
+✓ You frequently watch
+
+Machine Learning
+
+✓ Recently watched
+
+Startup Finance
+
+✓ Interested in
+
+Automation
+
+Therefore
+
+We recommend
+
+How AI Is Transforming Venture Capital
+
+Confidence
+
+93%
+
+Novelty
+
+87%
+
+Learning Value
+
+95%
+
+# System Architecture
+
+## High-Level Architecture
+
+                          ┌─────────────────────────┐
+                          │      Chrome Browser     │
+                          └────────────┬────────────┘
+                                       │
+                              Browser Extension
+                                       │
+              ┌────────────────────────┴─────────────────────────┐
+              │                                                  │
+     Content Scripts                                   Background Worker
+              │                                                  │
+              │                                          Authentication
+              │                                          Sync Engine
+              │                                          Cache Manager
+              │                                          Scheduler
+              │
+      Overlay UI (React)
+              │
+              ▼
+      Recommendation Dashboard
+              │
+              ▼
+──────────────────────── Secure API Layer ────────────────────────
+              │
+              ▼
+                  FastAPI Backend
+              │
+ ┌────────────┼──────────────┬─────────────┬───────────────┐
+ │            │              │             │               │
+History    Metadata      Embedding      Graph         Recommendation
+Collector  Pipeline      Engine         Builder       Engine
+ │            │              │             │               │
+ └────────────┴──────────────┴─────────────┴───────────────┘
+                          │
+                    PostgreSQL
+                          │
+                     Vector Database
+                          │
+                    Knowledge Graph
+
+
+
+# Complete Data Flow
+
+Step 1
+
+User opens YouTube.
+
+↓
+
+Extension loads automatically.
+
+↓
+
+Checks if recommendation cache exists.
+
+↓
+
+If cache expired
+
+begin synchronization.
+
+------------------------------------------------------------
+
+Step 2
+
+History Collector
+
+collects
+
+Watch History
+
+Liked Videos
+
+Subscriptions
+
+Playlists
+
+Watch Duration
+
+Completion %
+
+Search History (optional)
+
+------------------------------------------------------------
+
+Step 3
+
+Metadata Pipeline
+
+For every watched video
+
+retrieve
+
+Title
+
+Description
+
+Transcript
+
+Tags
+
+Category
+
+Channel
+
+Language
+
+Comments Count
+
+Publish Date
+
+Duration
+
+------------------------------------------------------------
+
+Step 4
+
+Embedding Engine
+
+Every transcript
+
+↓
+
+Split into chunks
+
+↓
+
+Generate semantic embeddings
+
+↓
+
+Store vectors
+
+↓
+
+Generate video embedding
+
+↓
+
+Generate channel embedding
+
+↓
+
+Generate topic embedding
+
+------------------------------------------------------------
+
+Step 5
+
+Interest Extractor
+
+Input
+
+Embedding
+
+Transcript
+
+Metadata
+
+Output
+
+Topics
+
+Skills
+
+Technologies
+
+Domains
+
+Named Entities
+
+Difficulty
+
+Learning Objectives
+
+------------------------------------------------------------
+
+Step 6
+
+Knowledge Graph
+
+Nodes
+
+Topics
+
+Creators
+
+Concepts
+
+Technologies
+
+Domains
+
+Skills
+
+Books
+
+Companies
+
+Research Papers
+
+Edges
+
+related_to
+
+learns_after
+
+depends_on
+
+watched_with
+
+recommended_with
+
+creator_of
+
+belongs_to
+
+updated_after_every_session
+
+------------------------------------------------------------
+
+Step 7
+
+Community Detection
+
+Find clusters
+
+Programming
+
+AI
+
+Cybersecurity
+
+Startups
+
+Finance
+
+Psychology
+
+History
+
+Space
+
+Science
+
+Music
+
+Movies
+
+Sports
+
+The system continuously discovers new communities.
+
+------------------------------------------------------------
+
+Step 8
+
+Intersection Engine
+
+Programming
+
++
+
+Finance
+
+↓
+
+Quantitative Trading
+
+Programming
+
++
+
+Psychology
+
+↓
+
+Behavioral UX
+
+History
+
++
+
+Military
+
+↓
+
+Logistics
+
+History
+
++
+
+Economics
+
+↓
+
+Economic Collapse
+
+AI
+
++
+
+Medicine
+
+↓
+
+Medical AI
+
+The more intersections discovered
+
+the stronger Vein becomes.
+
+------------------------------------------------------------
+
+Step 9
+
+Candidate Generator
+
+Search YouTube
+
+Find videos
+
+Generate top 500 candidates
+
+Remove
+
+Already watched
+
+Low quality
+
+Duplicates
+
+Very similar creators
+
+Old recommendations
+
+Then
+
+pass remaining candidates
+
+to ranking engine.
+
+------------------------------------------------------------
+
+Step 10
+
+Ranking Engine
+
+Score every candidate.
+
+Sort.
+
+Return
+
+Top 20
+
+Top 50
+
+Top 100
+
+Recommendations.
+
+------------------------------------------------------------
+
+Step 11
+
+Explanation Engine
+
+Generate
+
+Recommended because
+
+• Recently watched
+
+• Strong overlap
+
+• Hidden connection
+
+• Educational value
+
+• New creator
+
+
+# Browser Extension Architecture
+
+Folders
+
+extension/
+
+├── manifest.json
+
+├── background/
+
+│   ├── service-worker.ts
+│   ├── auth.ts
+│   ├── cache.ts
+│   ├── scheduler.ts
+│   └── messaging.ts
+
+├── content/
+
+│   ├── inject.ts
+│   ├── youtube-hooks.ts
+│   ├── recommendation-overlay.tsx
+│   ├── history-observer.ts
+│   └── ui-controller.ts
+
+├── popup/
+
+│   ├── popup.tsx
+│   ├── settings.tsx
+│   ├── privacy.tsx
+│   └── onboarding.tsx
+
+├── options/
+
+├── assets/
+
+├── shared/
+
+└── utils/
+
+Responsibilities
+
+Background Worker
+
+Responsible for
+
+Authentication
+
+API Communication
+
+Sync Scheduling
+
+Offline Queue
+
+Notification Handling
+
+Cache Refresh
+
+------------------------------------------------------------
+
+Content Script
+
+Responsible for
+
+Reading YouTube page
+
+Injecting custom feed
+
+Tracking page changes
+
+Detecting watched videos
+
+Replacing recommendation widgets
+
+Communicating with backend
+
+------------------------------------------------------------
+
+Popup
+
+Responsible for
+
+Login
+
+Privacy
+
+Sync
+
+Graph Preview
+
+Settings
+
+Statistics
+
+
+# Backend Microservices
+
+backend/
+
+├── api/
+
+│   ├── auth.py
+│   ├── history.py
+│   ├── recommendation.py
+│   ├── graph.py
+│   ├── search.py
+│   ├── analytics.py
+│   └── feedback.py
+
+├── services/
+
+│   ├── embedding_service.py
+│   ├── graph_service.py
+│   ├── transcript_service.py
+│   ├── ranking_service.py
+│   ├── novelty_service.py
+│   ├── explanation_service.py
+│   ├── clustering_service.py
+│   └── recommendation_service.py
+
+├── database/
+
+├── workers/
+
+├── models/
+
+├── schemas/
+
+├── ai/
+
+└── tests/
+
+
+
+# AI Pipeline
+
+Raw History
+
+↓
+
+Metadata Extraction
+
+↓
+
+Transcript Cleaning
+
+↓
+
+Chunking
+
+↓
+
+Embedding Generation
+
+↓
+
+Interest Extraction
+
+↓
+
+Topic Classification
+
+↓
+
+Graph Construction
+
+↓
+
+Cluster Detection
+
+↓
+
+Relationship Prediction
+
+↓
+
+Novelty Analysis
+
+↓
+
+Candidate Generation
+
+↓
+
+Recommendation Ranking
+
+↓
+
+Explanation Generation
+
+↓
+
+Feed Rendering
+
+
+# AI Agent Architecture
+
+Instead of a single AI model, Vein uses specialized agents.
+
+## Agent 1 — History Intelligence Agent
+
+Purpose
+
+Transform raw watch history into structured knowledge.
+
+Input
+
+Watch history
+
+Output
+
+Normalized viewing dataset
+
+------------------------------------------------------------
+
+## Agent 2 — Semantic Understanding Agent
+
+Purpose
+
+Read transcripts and determine
+
+Primary topic
+
+Secondary topics
+
+Difficulty
+
+Learning goals
+
+Key concepts
+
+------------------------------------------------------------
+
+## Agent 3 — Interest Evolution Agent
+
+Tracks
+
+Changing interests over time
+
+Detects
+
+Emerging interests
+
+Declining interests
+
+Seasonal interests
+
+Temporary interests
+
+------------------------------------------------------------
+
+## Agent 4 — Graph Builder Agent
+
+Creates
+
+Knowledge graph
+
+Updates
+
+Weights
+
+Connections
+
+Communities
+
+------------------------------------------------------------
+
+## Agent 5 — Discovery Agent
+
+Searches for
+
+Unknown creators
+
+Undiscovered lectures
+
+Small channels
+
+Hidden educational gems
+
+rather than only popular content.
+
+------------------------------------------------------------
+
+## Agent 6 — Recommendation Agent
+
+Combines
+
+Semantic similarity
+
+Novelty
+
+Intersections
+
+Quality
+
+Freshness
+
+Returns ranked feed.
+
+------------------------------------------------------------
+
+## Agent 7 — Explainability Agent
+
+Produces
+
+Human-readable reasons
+
+Confidence
+
+Curiosity score
+
+Educational value
+
+Novelty score
+
+------------------------------------------------------------
+
+## Agent 8 — Feedback Agent
+
+Learns from
+
+Clicks
+
+Skips
+
+Likes
+
+Dislikes
+
+Watch duration
+
+Rewatch behavior
+
+Updates user model.
+
+
+# User Interest Lifecycle
+
+Day 1
+
+User watches
+
+Python
+
+↓
+
+Interest Weight
+
+0.45
+
+------------------------------------------------------------
+
+Day 5
+
+User watches
+
+FastAPI
+
+Docker
+
+PostgreSQL
+
+↓
+
+Programming Weight
+
+0.67
+
+------------------------------------------------------------
+
+Day 20
+
+User starts watching
+
+Business
+
+↓
+
+New Business Cluster Created
+
+------------------------------------------------------------
+
+Day 60
+
+Programming
+
++
+
+Business
+
+↓
+
+AI SaaS
+
+↓
+
+Recommendations shift automatically.
+
+------------------------------------------------------------
+
+Month 6
+
+Interest graph evolves into
+
+Programming
+
+AI
+
+Startups
+
+Finance
+
+Leadership
+
+Instead of treating each independently
+
+Vein treats them as one evolving ecosystem.
+
+
+# Recommendation Intelligence Engine (RIE)
+
+Version: 1.0
+
+The Recommendation Intelligence Engine (RIE) is the core brain of Vein.
+
+Unlike traditional recommendation systems that optimize only for watch time,
+RIE optimizes for
+
+• Discovery
+• Learning
+• Curiosity
+• Diversity
+• Long-term engagement
+• Intellectual growth
+
+The engine consists of twelve cooperating stages.
+
+------------------------------------------------------------
+
+Stage 1
+
+User Knowledge Representation
+
+------------------------------------------------------------
+
+Instead of storing
+
+User likes AI
+
+Store
+
+Knowledge Profile
+
+Example
+
+Programming
+Weight: 0.92
+
+Artificial Intelligence
+Weight: 0.87
+
+Machine Learning
+Weight: 0.74
+
+Robotics
+Weight: 0.52
+
+History
+Weight: 0.38
+
+Economics
+Weight: 0.41
+
+Leadership
+Weight: 0.67
+
+Startups
+Weight: 0.71
+
+Psychology
+Weight: 0.34
+
+Each node also stores
+
+Confidence
+
+Recency
+
+Depth
+
+Curiosity
+
+Retention
+
+Difficulty
+
+Novelty Preference
+
+------------------------------------------------------------
+
+Stage 2
+
+Knowledge Depth Estimation
+
+------------------------------------------------------------
+
+Most recommendation engines assume
+
+Watched
+
+=
+
+Interested
+
+Vein does not.
+
+Example
+
+Watched
+
+Python Basics
+
+↓
+
+Maybe beginner.
+
+Watched
+
+Python Asyncio
+
+↓
+
+Intermediate.
+
+Watched
+
+CPython Memory Allocator
+
+↓
+
+Advanced.
+
+Therefore
+
+Vein estimates
+
+Knowledge Level
+
+for every topic.
+
+Example
+
+Machine Learning
+
+Knowledge Level
+
+82%
+
+Backend Engineering
+
+Knowledge Level
+
+61%
+
+Economics
+
+Knowledge Level
+
+34%
+
+History
+
+17%
+
+Recommendations adapt automatically.
+
+------------------------------------------------------------
+
+Stage 3
+
+Interest Evolution Timeline
+
+------------------------------------------------------------
+
+Every topic stores
+
+First Seen
+
+Last Seen
+
+Frequency
+
+Trend
+
+Growth Rate
+
+Decay Rate
+
+Example
+
+Programming
+
+██████████████
+
+Stable
+
+AI
+
+██████████████████
+
+Growing
+
+Gaming
+
+██████
+
+Declining
+
+Stocks
+
+████████
+
+Seasonal
+
+This prevents outdated interests from dominating recommendations.
+
+------------------------------------------------------------
+
+Stage 4
+
+Curiosity Radius
+
+------------------------------------------------------------
+
+Traditional Recommendation
+
+Recommend nearest neighbor.
+
+Vein
+
+Defines curiosity radius.
+
+Imagine graph.
+
+Python
+
+↓
+
+FastAPI
+
+↓
+
+Docker
+
+↓
+
+Kubernetes
+
+↓
+
+Cloud
+
+↓
+
+Distributed Systems
+
+↓
+
+Microservices
+
+↓
+
+Observability
+
+User watches
+
+Python
+
+FastAPI
+
+Docker
+
+Current YouTube
+
+↓
+
+More Docker.
+
+Vein
+
+Expands radius.
+
+↓
+
+Distributed Systems
+
+↓
+
+Cloud Architecture
+
+↓
+
+Site Reliability
+
+↓
+
+Backend Scaling
+
+Radius grows with confidence.
+
+
+
+# Interest Graph Mathematics
+
+Every user is represented as
+
+G(U)
+
+where
+
+Nodes
+
+=
+
+Topics
+
+Edges
+
+=
+
+Relationships
+
+Weights
+
+=
+
+Interest Strength
+
+Every node
+
+contains
+
+Interest Score
+
+Knowledge Depth
+
+Curiosity Score
+
+Retention Score
+
+Novelty Preference
+
+Confidence
+
+Every edge stores
+
+Semantic Similarity
+
+Temporal Similarity
+
+Transition Probability
+
+Learning Dependency
+
+Watch Correlation
+
+
+
+# Interest Score Formula
+
+InterestScore
+
+=
+
+FrequencyWeight
+
+×
+
+CompletionWeight
+
+×
+
+WatchTimeWeight
+
+×
+
+RecencyWeight
+
+×
+
+RewatchWeight
+
+×
+
+InteractionWeight
+
+×
+
+SemanticConfidence
+
+Where
+
+FrequencyWeight
+
+How often topic appears.
+
+CompletionWeight
+
+Average completion.
+
+WatchTimeWeight
+
+Minutes invested.
+
+RecencyWeight
+
+Recent interests receive temporary boost.
+
+RewatchWeight
+
+Repeated viewing increases confidence.
+
+InteractionWeight
+
+Likes
+
+Comments
+
+Bookmarks
+
+Playlists
+
+Subscriptions
+
+SemanticConfidence
+
+How confidently AI identified topic.
+
+
+# Knowledge Depth Formula
+
+KnowledgeDepth
+
+=
+
+TopicDifficulty
+
+×
+
+CompletionRate
+
+×
+
+AdvancedContentRatio
+
+×
+
+LongVideoRatio
+
+×
+
+RetentionRate
+
+Example
+
+Watching
+
+Python in 5 Minutes
+
+does not imply expertise.
+
+Watching
+
+MIT Distributed Systems
+
+does.
+
+
+# Curiosity Score
+
+CuriosityScore
+
+=
+
+UniqueChannels
+
++
+
+UniqueDomains
+
++
+
+ResearchVideos
+
++
+
+ConferenceTalks
+
++
+
+Books
+
++
+
+Documentaries
+
++
+
+Podcasts
+
++
+
+Lectures
+
+Users who naturally explore receive
+
+higher curiosity score.
+
+Recommendations become more adventurous.
+
+
+# Novelty Engine
+
+This is Vein's biggest innovation.
+
+Current systems
+
+maximize familiarity.
+
+Vein
+
+balances
+
+Familiarity
+
++
+
+Novelty.
+
+Too familiar
+
+↓
+
+Boring.
+
+Too novel
+
+↓
+
+Irrelevant.
+
+Optimal Zone
+
+↓
+
+Interesting.
+
+Novelty Score
+
+uses
+
+Semantic Distance
+
+Topic Distance
+
+Creator Distance
+
+Channel Distance
+
+Learning Distance
+
+Time Distance
+
+Community Distance
+
+
+# Exploration vs Exploitation
+
+Every recommendation belongs to one category.
+
+Category A
+
+Safe Recommendation
+
+Known interest.
+
+Example
+
+FastAPI
+
+↓
+
+Advanced FastAPI.
+
+------------------------------------------------------------
+
+Category B
+
+Adjacent Discovery
+
+Nearby topic.
+
+FastAPI
+
+↓
+
+System Design.
+
+------------------------------------------------------------
+
+Category C
+
+Intersection Discovery
+
+Programming
+
++
+
+Finance
+
+↓
+
+High Frequency Trading.
+
+------------------------------------------------------------
+
+Category D
+
+Unexpected Discovery
+
+Programming
+
++
+
+History
+
+↓
+
+History of Computing.
+
+------------------------------------------------------------
+
+Category E
+
+Wild Discovery
+
+Programming
+
++
+
+Music
+
+↓
+
+DSP Programming.
+
+The feed intentionally mixes all five.
+
+
+# Recommendation Pipeline
+
+Raw Candidates
+
+↓
+
+Quality Filter
+
+↓
+
+Language Filter
+
+↓
+
+Duplicate Removal
+
+↓
+
+Previously Seen Removal
+
+↓
+
+Semantic Similarity
+
+↓
+
+Interest Matching
+
+↓
+
+Novelty Analysis
+
+↓
+
+Graph Traversal
+
+↓
+
+Intersection Detection
+
+↓
+
+Ranking
+
+↓
+
+Diversity Optimization
+
+↓
+
+Feed Generation
+
+↓
+
+Explanation Generation
+
+
+# Candidate Generation
+
+Instead of generating
+
+100 candidates
+
+Generate
+
+10,000+
+
+possible candidates.
+
+Sources
+
+Trending
+
+Subscriptions
+
+Search
+
+Small Creators
+
+Educational Channels
+
+Conference Talks
+
+Research Lectures
+
+Community Recommendations
+
+Hidden Gems
+
+Then
+
+AI filters them.
+
+
+# Multi-Objective Ranking
+
+Traditional systems optimize
+
+Watch Time.
+
+Vein optimizes
+
+Learning
+
+Discovery
+
+Engagement
+
+Diversity
+
+Novelty
+
+Educational Value
+
+Creator Diversity
+
+Long-Term Satisfaction
+
+Ranking Formula
+
+Final Score
+
+=
+
+0.20 Interest Match
+
++
+
+0.18 Knowledge Gap
+
++
+
+0.15 Novelty
+
++
+
+0.12 Educational Quality
+
++
+
+0.10 Creator Diversity
+
++
+
+0.08 Community Reputation
+
++
+
+0.07 Freshness
+
++
+
+0.05 Session Context
+
++
+
+0.05 Long-Term Growth
+
+
+
+# Graph Traversal Engine
+
+Vein does not search
+
+nearest neighbor.
+
+Instead
+
+Uses graph traversal.
+
+Possible algorithms
+
+Breadth First Search
+
+Weighted BFS
+
+PageRank
+
+Personalized PageRank
+
+Random Walk
+
+Node2Vec
+
+GraphSAGE
+
+Graph Attention Networks
+
+Leiden Community Detection
+
+Louvain
+
+Label Propagation
+
+The graph evolves every session.
+
+
+# User Feedback Loop
+
+Every interaction changes the graph.
+
+User watches
+
+↓
+
+Increase node confidence.
+
+User skips
+
+↓
+
+Decrease confidence.
+
+User rewatches
+
+↓
+
+Increase importance.
+
+User subscribes
+
+↓
+
+Increase creator weight.
+
+User dislikes
+
+↓
+
+Reduce recommendation probability.
+
+User adds to playlist
+
+↓
+
+Increase educational confidence.
+
+Graph updates continuously.
+
+
+# Reinforcement Learning Layer
+
+Instead of fixed weights
+
+Vein continuously learns.
+
+Objective
+
+Maximize
+
+Long-Term User Satisfaction
+
+instead of
+
+Immediate Watch Time.
+
+Reward Signals
+
+Watch Completion
+
+Session Satisfaction
+
+Saved Videos
+
+Playlist Adds
+
+Subscriptions
+
+Positive Feedback
+
+Return Visits
+
+Knowledge Growth
+
+Penalty Signals
+
+Immediate Exit
+
+Skip
+
+Hide Recommendation
+
+Repeated Creator Fatigue
+
+Topic Fatigue
+
+
+
+# Echo Chamber Detection
+
+Measure
+
+Creator Concentration
+
+Topic Concentration
+
+Political Bias
+
+Educational Diversity
+
+Community Diversity
+
+If concentration exceeds threshold
+
+Automatically inject
+
+Discovery Content.
+
+Example
+
+90%
+
+Programming
+
+↓
+
+Inject
+
+Psychology
+
+Business
+
+History
+
+Design
+
+to increase intellectual diversity.
+
+
+# Serendipity Engine
+
+This module intentionally creates
+
+"Wow, I never would have searched for this."
+
+Example
+
+User Interests
+
+AI
+
+History
+
+Architecture
+
+Result
+
+How Ancient Roman Engineering Inspires Modern AI Infrastructure
+
+Not because keywords matched,
+
+but because concepts intersected.
+
+This is the defining experience of Vein.
+
+# Repository Architecture
+
+vein/
+
+├── apps/
+│   ├── extension/              # Chrome Extension (Manifest V3)
+│   ├── dashboard/              # Analytics dashboard
+│   ├── landing/                # Marketing site
+│   └── admin/                  # Internal administration
+
+├── backend/
+│   ├── api/
+│   ├── auth/
+│   ├── recommendation/
+│   ├── graph/
+│   ├── embeddings/
+│   ├── transcripts/
+│   ├── search/
+│   ├── analytics/
+│   ├── feedback/
+│   ├── users/
+│   ├── cache/
+│   ├── workers/
+│   └── tests/
+
+├── ai/
+│   ├── prompts/
+│   ├── agents/
+│   ├── ranking/
+│   ├── graph_builder/
+│   ├── clustering/
+│   ├── embeddings/
+│   ├── novelty/
+│   ├── explainability/
+│   ├── feedback_learning/
+│   └── evaluation/
+
+├── packages/
+│   ├── shared-types/
+│   ├── ui-components/
+│   ├── graph-sdk/
+│   ├── recommendation-sdk/
+│   └── utilities/
+
+├── infrastructure/
+│   ├── docker/
+│   ├── kubernetes/
+│   ├── terraform/
+│   ├── github-actions/
+│   └── monitoring/
+
+├── docs/
+│   ├── architecture/
+│   ├── api/
+│   ├── algorithms/
+│   ├── privacy/
+│   ├── deployment/
+│   └── research/
+
+├── datasets/
+├── scripts/
+└── README.md
+
+Chrome Extension
+        │
+        ▼
+API Gateway
+        │
+ ┌──────┼────────┬─────────┬─────────┐
+ │      │        │         │         │
+Auth  History  Graph   Ranking   Analytics
+ │      │        │         │         │
+ └──────┴────────┴─────────┴─────────┘
+        │
+        ▼
+Event Bus (Async Processing)
+        │
+ ┌──────┼─────────────┬─────────────┐
+ │      │             │             │
+Embedding Worker  Graph Worker  Feedback Worker
+ │      │             │
+ └──────┴─────────────┘
+        │
+        ▼
+PostgreSQL + Vector DB + Graph DB + Redis
+
+
+
+
+# Repository Structure
+
+vein/
+├── extension/
+│   ├── background/
+│   ├── content/
+│   ├── popup/
+│   ├── options/
+│   └── manifest.json
+│
+├── backend/
+│   ├── api/
+│   ├── services/
+│   ├── workers/
+│   ├── models/
+│   └── database/
+│
+├── ai/
+│   ├── embeddings/
+│   ├── graph/
+│   ├── ranking/
+│   ├── prompts/
+│   └── explainability/
+│
+├── shared/
+├── docs/
+└── tests/
+
+------------------------------------------------------------
+
+# UI / UX
+
+## Home Feed
+
+• Replace YouTube recommendations
+• Recommendation cards
+• "Why Recommended"
+• Interest Tags
+• Refresh Feed
+
+------------------------------------------------------------
+
+## Popup
+
+• Sync History
+• View Top Interests
+• Privacy Settings
+• Force Refresh
+• Export Data
+
+------------------------------------------------------------
+
+## Settings
+
+• Enable/Disable Vein
+• Clear History
+• Rebuild Graph
+• AI Provider
+• Recommendation Diversity Slider
+
+------------------------------------------------------------
+
+# Chrome Extension Internals
+
+Background Service
+
+• Sync scheduler
+• API communication
+• Authentication
+• Local storage
+• Cache manager
+
+Content Script
+
+• Detect YouTube pages
+• Replace recommendation container
+• Inject recommendation cards
+• Capture user feedback
+
+Popup
+
+• Settings
+• Graph summary
+• Manual sync
+
+------------------------------------------------------------
+
+# Database Design
+
+Users
+
+user_id
+created_at
+
+Videos
+
+video_id
+title
+channel
+transcript
+category
+
+History
+
+user_id
+video_id
+watch_time
+completion
+timestamp
+
+Recommendations
+
+recommendation_id
+video_id
+score
+reason
+
+Feedback
+
+video_id
+clicked
+watched
+skipped
+
+------------------------------------------------------------
+
+# Graph Database Schema
+
+Nodes
+
+Topic
+Creator
+Technology
+Skill
+Domain
+
+Edges
+
+WATCHED
+RELATED_TO
+LEARNS
+INTERSECTS
+CREATED_BY
+
+Properties
+
+weight
+confidence
+frequency
+last_updated
+
+------------------------------------------------------------
+
+# Vector Database
+
+Collection
+
+video_embeddings
+
+Fields
+
+video_id
+
+embedding
+
+topic
+
+language
+
+Metadata
+
+channel
+
+duration
+
+category
+
+------------------------------------------------------------
+
+# Backend APIs
+
+POST /sync
+
+POST /history
+
+POST /extract
+
+POST /graph
+
+POST /recommend
+
+POST /feedback
+
+GET /profile
+
+GET /interests
+
+------------------------------------------------------------
+
+# AI Modules
+
+History Extractor
+
+↓
+
+Interest Extractor
+
+↓
+
+Embedding Generator
+
+↓
+
+Graph Builder
+
+↓
+
+Intersection Finder
+
+↓
+
+Recommendation Ranker
+
+↓
+
+Explanation Generator
+
+------------------------------------------------------------
+
+# Prompt Library
+
+Interest Extraction
+
+"Extract structured topics, skills, domains and technologies from this transcript."
+
+Recommendation
+
+"Recommend videos maximizing novelty while respecting the user's strongest interests."
+
+Explanation
+
+"Explain recommendation in less than 30 words."
+
+------------------------------------------------------------
+
+# ML Pipeline
+
+History
+
+↓
+
+Metadata
+
+↓
+
+Embeddings
+
+↓
+
+Interest Extraction
+
+↓
+
+Graph Update
+
+↓
+
+Candidate Generation
+
+↓
+
+Ranking
+
+↓
+
+Recommendation
+
+------------------------------------------------------------
+
+# User Model
+
+Track
+
+Interest Score
+
+Knowledge Level
+
+Recency
+
+Novelty Preference
+
+Creator Diversity
+
+Topic Diversity
+
+Session Intent
+
+------------------------------------------------------------
+
+# Performance
+
+• Lazy loading
+• Batch embedding
+• Async workers
+• Background syncing
+• Incremental graph updates
+• Pagination
+
+------------------------------------------------------------
+
+# Cache
+
+Browser Cache
+
+Recent recommendations
+
+↓
+
+Redis
+
+Embeddings
+
+↓
+
+Vector Cache
+
+Frequently searched vectors
+
+------------------------------------------------------------
+
+# Security
+
+• Explicit user consent
+• Encrypt local storage
+• HTTPS only
+• OAuth authentication
+• Delete all user data
+• No third-party sharing
+
+------------------------------------------------------------
+
+# Testing
+
+Unit Tests
+
+Interest extraction
+
+Graph generation
+
+Ranking
+
+Integration Tests
+
+API
+
+Extension
+
+End-to-End
+
+Install
+
+Sync
+
+Recommendation
+
+Feedback
+
+------------------------------------------------------------
+
+# Deployment
+
+Frontend
+
+Chrome Web Store
+
+Backend
+
+Docker
+
+FastAPI
+
+Railway / Render / Fly.io
+
+Database
+
+PostgreSQL
+
+CI/CD
+
+GitHub Actions
+
+------------------------------------------------------------
+
+# Analytics
+
+Track
+
+Sync Success
+
+Recommendation Click Rate
+
+Watch Completion
+
+Novelty Score
+
+Channel Diversity
+
+User Retention
+
+------------------------------------------------------------
+
+# Monetization
+
+Free
+
+20 recommendations/day
+
+Premium
+
+Unlimited recommendations
+
+Advanced graph
+
+Weekly reports
+
+Learning paths
+
+Enterprise
+
+Research dashboard
+
+Team knowledge graphs
+
+------------------------------------------------------------
+
+# Chrome Web Store Checklist
+
+✓ Manifest V3
+
+✓ Icons
+
+✓ Screenshots
+
+✓ Privacy Policy
+
+✓ Terms of Service
+
+✓ Permission Justification
+
+✓ Store Listing
+
+✓ Demo Video
+
+------------------------------------------------------------
+
+# Future Roadmap
+
+V1
+
+YouTube only
+
+V2
+
+Spotify
+
+Reddit
+
+Medium
+
+V3
+
+Research papers
+
+Podcasts
+
+Books
+
+V4
+
+AI Learning Assistant
+
+Cross-platform curiosity graph
+
+------------------------------------------------------------
+
+# Antigravity Master Prompt
+
+ROLE
+
+You are a Principal Software Architect, Senior Chrome Extension Engineer, Machine Learning Engineer, and Product Designer.
+
+OBJECTIVE
+
+Build Vein, a production-ready Chrome extension that replaces YouTube recommendations with an AI-powered curiosity graph.
+
+REQUIREMENTS
+
+• React + TypeScript + Tailwind
+• Manifest V3
+• FastAPI backend
+• PostgreSQL
+• FAISS vector search
+• Sentence Transformers
+• Graph-based recommendation engine
+• Interest extraction from watch history and transcripts
+• Intersection-based recommendations
+• Explainable AI recommendations
+• Responsive UI
+• Local-first privacy
+• Dockerized deployment
+• Complete test suite
+
+DELIVERABLES
+
+1. Complete repository
+2. Production-ready code
+3. Database schema
+4. REST APIs
+5. AI pipeline
+6. Graph engine
+7. Browser extension
+8. Documentation
+9. Docker deployment
+10. Chrome Web Store-ready package
+
+SUCCESS CRITERIA
+
+• Recommendations differ noticeably from YouTube.
+• Every recommendation has a clear explanation.
+• New creators and interdisciplinary content are surfaced.
+• Extension is installable and demo-ready for a hackathon.
+
+

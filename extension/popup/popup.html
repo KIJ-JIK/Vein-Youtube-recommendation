@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vein - Curiosity Dashboard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="vein-popup">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo-area">
+        <img src="../icons/icon48.png" class="logo-icon" alt="Vein" width="20" height="20">
+        <h1 class="logo-title">VEIN</h1>
+      </div>
+      <div class="status-indicator">
+        <span class="status-dot" id="api-status-dot"></span>
+        <span class="status-lbl" id="api-status-text">CHECKING...</span>
+      </div>
+    </header>
+
+    <!-- API Key Setup -->
+    <section class="api-key-section" id="api-key-section">
+      <h2 class="section-title">Gemini API Key</h2>
+      <div class="api-key-row">
+        <input type="password" class="api-key-input" id="api-key-input" placeholder="Paste your Gemini API key..." />
+        <button class="api-key-save-btn" id="api-key-save-btn">Save</button>
+      </div>
+      <p class="api-key-hint">Free from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a></p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Curiosity Score Card -->
+      <section class="score-card">
+        <div class="score-circle">
+          <span class="score-num" id="curiosity-score">--</span>
+          <span class="score-lbl">Curiosity Index</span>
+        </div>
+        <div class="stats-row">
+          <div class="stat-box">
+            <span class="stat-num" id="node-count">0</span>
+            <span class="stat-lbl">Interests</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" id="edge-count">0</span>
+            <span class="stat-lbl">Connections</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Top Interests -->
+      <section class="section">
+        <h2 class="section-title">Top Curiosity Nodes</h2>
+        <div class="interest-list" id="interest-container">
+          <div class="placeholder-text">Sync your watch history to extract topics...</div>
+        </div>
+      </section>
+
+      <!-- Recent History -->
+      <section class="section">
+        <h2 class="section-title">Recent Discoveries</h2>
+        <div class="recent-list" id="recent-container">
+          <div class="placeholder-text">No recently watched videos logged.</div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Controls -->
+    <footer class="footer">
+      <span class="user-id-text" id="user-id">User ID: --</span>
+      <button class="sync-btn" id="sync-now-btn">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-right:4px;"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+        Rebuild Graph
+      </button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
